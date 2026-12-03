@@ -1,3 +1,6 @@
 [submodule "iterm2/colors/dracula"]
 	path = iterm2/colors/dracula
 	url = https://github.com/dracula/iterm.git
+[submodule "ghostty/.config/ghostty/themes/dracula-repo"]
+	path = ghostty/.config/ghostty/themes/dracula-repo
+	url = https://github.com/dracula/ghostty.git
