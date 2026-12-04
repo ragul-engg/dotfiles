@@ -129,8 +129,8 @@ add-zsh-hook precmd _lazy_init
 
 #eval "$(starship init zsh)"
 
-source ~/.shell_aliases
-source ~/.shell_functions
+source ~/.shell_aliases.zsh
+source ~/.shell_functions.zsh
 
 [ -f $HOME/.zsh_opts ] && . $HOME/.zsh_opts
 
