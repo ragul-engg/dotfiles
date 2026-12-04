@@ -1,6 +1,5 @@
 theme = dracula
 font-family = "JetBrainsMono NFM"
-font-size = 10
 maximize = true
 
 copy-on-select = clipboard
