@@ -29,6 +29,6 @@ hosts:
         api_host: gitlab.com
         # Your GitLab access token. To get one, read https://docs.gitlab.com/user/profile/personal_access_tokens/
         token:
-last_seen_version: v1.131.0
+last_seen_version: v1.138.0
 last_whatsnew_version: v1.111.0
 glamour_style_auto_migrated: "true"
