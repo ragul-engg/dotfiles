@@ -9,3 +9,5 @@ mise.local.toml
 
 
 **/.claude/settings.local.json
+
+.gitlab-ci-local/
