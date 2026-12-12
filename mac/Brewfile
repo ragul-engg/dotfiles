@@ -27,8 +27,6 @@ brew "btop"
 brew "cmatrix"
 # Container runtimes on MacOS (and Linux) with minimal setup
 brew "colima"
-# Create and run Linux containers using lightweight virtual machines
-brew "container"
 # Container Signing
 brew "cosign"
 # Apjanke's fork of the classic cowsay project
@@ -63,6 +61,8 @@ brew "git"
 brew "git-filter-repo"
 # Git extension for versioning large files
 brew "git-lfs"
+# Run gitlab pipelines locally as shell executor or docker executor
+brew "gitlab-ci-local"
 # Audit git repos for secrets
 brew "gitleaks"
 # Open-source GitLab command-line tool
@@ -77,6 +77,8 @@ brew "go"
 brew "graphviz"
 # GNU troff text-formatting system
 brew "groff"
+# Vulnerability scanner for container images and filesystems
+brew "grype"
 # Smarter Dockerfile linter to validate best practices
 brew "hadolint"
 # Kubernetes package manager
@@ -201,8 +203,12 @@ cask "bruno"
 cask "claude"
 # Web browser
 cask "firefox"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
 # Web browser
 cask "google-chrome"
 # Keyboard shortcuts for every button on your screen
@@ -211,6 +217,10 @@ cask "homerow"
 cask "iterm2"
 # JetBrains tools manager
 cask "jetbrains-toolbox"
+# Communicate with your handheld devices
+cask "kde-connect"
+# GPU-based terminal emulator
+cask "kitty"
 # Free cross-platform office suite, fresh version
 cask "libreoffice"
 # Clipboard manager
