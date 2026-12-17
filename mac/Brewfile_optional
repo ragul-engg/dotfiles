@@ -1,0 +1,52 @@
+# Container Signing
+brew "cosign"
+# Diff that understands syntax
+brew "difftastic"
+# Tool for exploring each layer in a docker image
+brew "dive"
+# Console Matrix
+brew "cmatrix"
+# Apjanke's fork of the classic cowsay project
+brew "cowsay"
+# Banner-like program prints strings as ASCII art
+brew "figlet"
+# Configurable static site generator
+brew "hugo"
+# Easily check your clusters for use of deprecated APIs
+brew "kubent"
+# Kubernetes testing according to Hardening Guidance by NSA and CISA
+brew "kubescape"
+# Run local Kubernetes cluster in Docker
+brew "kind"
+# Scanning your k8s clusters, diagnosing, and triaging issues in simple English
+brew "k8sgpt"
+# Find what models run on your hardware
+brew "llmfit"
+# Rainbows and unicorns in your console!
+brew "lolcat"
+# Run a Kubernetes cluster locally
+brew "minikube"
+# CLI tool to help discover deprecated apiVersions in Kubernetes
+brew "pluto"
+# Serves a fully RESTful API from any existing PostgreSQL database
+brew "postgrest"
+# CLI tool to generate terraform files from existing infrastructure
+brew "terraformer"
+# Securely stores and accesses AWS credentials in a development environment
+cask "aws-vault-binary"
+# Communicate with your handheld devices
+cask "kde-connect"
+# Minimal installer for conda
+cask "miniconda"
+# Terminal emulator as alternative to Apple's Terminal app
+cask "iterm2"
+# GPU-based terminal emulator
+cask "kitty"
+# Open-source software for live streaming and screen recording
+cask "obs"
+# Web browser
+cask "google-chrome"
+# Free and open-source RSS reader
+cask "netnewswire"
+# Remote pair programming
+cask "pop-app"
